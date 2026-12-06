@@ -23,7 +23,7 @@ set :deploy_to, "/var/www/vhosts/ranking_api"
 append :linked_files, ".env"
 
 # Default value for linked_dirs is []
-append :linked_dirs, "log", "static"
+append :linked_dirs, "log"
 
 # Default value for default_env is {}
 # set :default_env, { path: "/opt/ruby/bin:$PATH" }
@@ -42,7 +42,7 @@ namespace :deploy do
   desc "Restart API service"
   task :restart_api do
     on roles(:app) do
-      execute :sudo, :systemctl, :restart, :humake_api
+      execute :sudo, :systemctl, :restart, :ranking_api
     end
   end
 end
