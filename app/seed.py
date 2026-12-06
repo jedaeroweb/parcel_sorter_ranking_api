@@ -38,18 +38,33 @@ DEV_TOKENS = [f"dev-token-{i}" for i in range(1, 4)]
 DEV_TOKEN_TTL = timedelta(days=7)
 
 
+# 스테이지(라인)별 제한 시간(초). 게임의 stages 설정과 맞출 것
+STAGE_SECONDS = [120, 140, 160, 180, 200, 220]
+
+
 def _random_play(rng: random.Random) -> dict:
-    """GAME_RULES 검증을 통과하는 그럴듯한 플레이 결과를 만든다."""
+    """GAME_RULES 검증을 통과하는 그럴듯한 플레이 결과를 만든다.
+
+    도달한 라인이 높을수록 플레이 시간이 길고 처리한 택배/점수도 많아지도록 생성한다.
+    """
     rule = GAME_RULES[GAME_ID]
-    duration_ms = rng.randint(60_000, 300_000)
+    stage = rng.randint(1, rule.max_stage)
+
+    # 해당 라인에 도달해 그 라인 안에서 끝난 플레이 시간
+    start_sec = sum(STAGE_SECONDS[: stage - 1])
+    end_sec = start_sec + STAGE_SECONDS[stage - 1]
+    duration_ms = rng.randint(max(start_sec, 30) * 1000, end_sec * 1000)
+
     max_total = int(duration_ms / 1000 * rule.max_packages_per_second)
-    total = rng.randint(20, min(max_total, 200))
+    pace = rng.uniform(0.25, 0.6)  # 초당 처리 택배 수
+    total = max(10, min(max_total, int(duration_ms / 1000 * pace)))
     wrong = rng.randint(0, max(1, total // 8))
     correct = total - wrong
     score = max(0, correct * rng.randint(80, 200) - wrong * 50)
     return {
         "score": score,
         "duration_ms": duration_ms,
+        "stage": stage,
         "stats": {"total_packages": total, "correct_packages": correct, "wrong_packages": wrong},
     }
 

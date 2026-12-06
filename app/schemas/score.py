@@ -25,6 +25,8 @@ class ScoreCreate(BaseModel):
     # strict: "15800" 같은 문자열이나 15800.5 같은 실수는 거부
     score: int = Field(ge=0, strict=True)
     duration_ms: int = Field(gt=0, strict=True)
+    # 도달한 스테이지(라인). 구버전 클라이언트 호환을 위해 선택 항목
+    stage: int | None = Field(default=None, ge=1, strict=True)
     stats: ScoreStats
 
     @field_validator("nickname")

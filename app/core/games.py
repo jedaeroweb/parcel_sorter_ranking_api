@@ -12,6 +12,8 @@ class GameRule:
     max_points_per_package: int
     # 초당 처리 가능한 최대 택배 수
     max_packages_per_second: float
+    # 최대 스테이지(라인) 수
+    max_stage: int
 
 
 GAME_RULES: dict[str, GameRule] = {
@@ -21,6 +23,7 @@ GAME_RULES: dict[str, GameRule] = {
         max_duration_ms=60 * 60 * 1000,  # 1시간
         max_points_per_package=500,
         max_packages_per_second=3.0,
+        max_stage=6,
     ),
 }
 

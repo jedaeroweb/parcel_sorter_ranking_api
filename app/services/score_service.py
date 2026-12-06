@@ -30,6 +30,10 @@ def _validate_score(data: ScoreCreate, rule: GameRule, elapsed_ms: int) -> None:
     if data.duration_ms > elapsed_ms + 5_000:
         raise ScoreValidationError("Play duration exceeds session lifetime")
 
+    # 스테이지(라인) 범위
+    if data.stage is not None and data.stage > rule.max_stage:
+        raise ScoreValidationError("Stage out of range")
+
     # 6. 통계 ↔ 점수 정합성 (total = correct + wrong 은 스키마에서 검사)
     if data.score > stats.correct_packages * rule.max_points_per_package:
         raise ScoreValidationError("Score is inconsistent with stats")
@@ -76,6 +80,7 @@ def submit_score(db: Session, token: str, data: ScoreCreate) -> ScoreResponse:
         nickname=data.nickname,
         score=data.score,
         duration_ms=data.duration_ms,
+        stage=data.stage,
         stats=data.stats.model_dump(),
         created_at=now,
     )

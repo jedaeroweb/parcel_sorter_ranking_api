@@ -34,6 +34,7 @@ class GameScore(Base):
     nickname: Mapped[str] = mapped_column(String(30), nullable=False, comment="닉네임")
     score: Mapped[int] = mapped_column(Integer, nullable=False, comment="점수")
     duration_ms: Mapped[int] = mapped_column(Integer, nullable=False, comment="플레이 시간")
+    stage: Mapped[int | None] = mapped_column(Integer, nullable=True, comment="도달한 스테이지(라인)")
     stats: Mapped[dict[str, Any] | None] = mapped_column(JSON, nullable=True, comment="게임 통계")
     created_at: Mapped[datetime] = mapped_column(
         DateTime, nullable=False, default=utc_now, server_default=func.now(), comment="등록 시간"
