@@ -713,3 +713,32 @@ Package operations: 38 installs,
   INFO [8e0a7272] Running /usr/bin/env echo "Branch main (at e321150c2cf9a0db51d2c5cfc1029dd469545040) deployed as release 20261206084626 by toughjjh" >> /var/www/vhosts/ranking_api/revisions.log as deploy@deploy_server
  DEBUG [8e0a7272] Command: cd /var/www/vhosts/ranking_api/releases && ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env echo "Branch main (at e321150c2cf9a0db51d2c5cfc1029dd469545040) deployed as release 20261206084626 by toughjjh" >> /var/www/vhosts/ranking_api/revisions.log )
   INFO [8e0a7272] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO ---------------------------------------------------------------------------
+  INFO START 2026-12-06 23:10:21 +0900 cap production deploy
+  INFO ---------------------------------------------------------------------------
+  INFO [feb8a4ef] Running /usr/bin/env mkdir -p /tmp as deploy@deploy_server
+ DEBUG [feb8a4ef] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /tmp )
+  INFO [feb8a4ef] Finished in 0.124 seconds with exit status 0 (successful).
+ DEBUG Uploading /tmp/git-ssh-405d8a608f70882d3e7f.sh 0.0%
+  INFO Uploading /tmp/git-ssh-405d8a608f70882d3e7f.sh 100.0%
+  INFO [01a70f85] Running /usr/bin/env chmod 700 /tmp/git-ssh-405d8a608f70882d3e7f.sh as deploy@deploy_server
+ DEBUG [01a70f85] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env chmod 700 /tmp/git-ssh-405d8a608f70882d3e7f.sh )
+  INFO [01a70f85] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [b525a66f] Running /usr/bin/env git ls-remote git@github.com:jedaeroweb/parcel_sorter_ranking_api.git HEAD as deploy@deploy_server
+ DEBUG [b525a66f] Command: ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-405d8a608f70882d3e7f.sh" ; /usr/bin/env git ls-remote git@github.com:jedaeroweb/parcel_sorter_ranking_api.git HEAD )
+ DEBUG [b525a66f] 	2cd156178682b8de9a0592c7d6564b9b7221de05	HEAD
+  INFO [b525a66f] Finished in 2.009 seconds with exit status 0 (successful).
+  INFO [b7456130] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared /var/www/vhosts/ranking_api/releases as deploy@deploy_server
+ DEBUG [b7456130] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared /var/www/vhosts/ranking_api/releases )
+  INFO [b7456130] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO [07478e05] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared/log as deploy@deploy_server
+ DEBUG [07478e05] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared/log )
+  INFO [07478e05] Finished in 0.014 seconds with exit status 0 (successful).
+  INFO [3268cf54] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared as deploy@deploy_server
+ DEBUG [3268cf54] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared )
+  INFO [3268cf54] Finished in 0.014 seconds with exit status 0 (successful).
+ DEBUG [dd872268] Running [ -f /var/www/vhosts/ranking_api/shared/.env, .python-version ] as deploy@deploy_server
+ DEBUG [dd872268] Command: [ -f /var/www/vhosts/ranking_api/shared/.env, .python-version ]
+ DEBUG [dd872268] 	bash: line 1: [: /var/www/vhosts/ranking_api/shared/.env,: binary operator expected
+ DEBUG [dd872268] Finished in 0.010 seconds with exit status 2 (failed).
+ ERROR linked file /var/www/vhosts/ranking_api/shared/.env, .python-version does not exist on deploy_server
