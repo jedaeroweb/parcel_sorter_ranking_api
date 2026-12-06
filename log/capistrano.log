@@ -742,3 +742,218 @@ Package operations: 38 installs,
  DEBUG [dd872268] 	bash: line 1: [: /var/www/vhosts/ranking_api/shared/.env,: binary operator expected
  DEBUG [dd872268] Finished in 0.010 seconds with exit status 2 (failed).
  ERROR linked file /var/www/vhosts/ranking_api/shared/.env, .python-version does not exist on deploy_server
+  INFO ---------------------------------------------------------------------------
+  INFO START 2026-12-06 23:14:22 +0900 cap production deploy
+  INFO ---------------------------------------------------------------------------
+  INFO [297aaa0f] Running /usr/bin/env mkdir -p /tmp as deploy@deploy_server
+ DEBUG [297aaa0f] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /tmp )
+  INFO [297aaa0f] Finished in 0.123 seconds with exit status 0 (successful).
+ DEBUG Uploading /tmp/git-ssh-14583301a7a46ee6d6b5.sh 0.0%
+  INFO Uploading /tmp/git-ssh-14583301a7a46ee6d6b5.sh 100.0%
+  INFO [c4379376] Running /usr/bin/env chmod 700 /tmp/git-ssh-14583301a7a46ee6d6b5.sh as deploy@deploy_server
+ DEBUG [c4379376] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env chmod 700 /tmp/git-ssh-14583301a7a46ee6d6b5.sh )
+  INFO [c4379376] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [267e8d61] Running /usr/bin/env git ls-remote git@github.com:jedaeroweb/parcel_sorter_ranking_api.git HEAD as deploy@deploy_server
+ DEBUG [267e8d61] Command: ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env git ls-remote git@github.com:jedaeroweb/parcel_sorter_ranking_api.git HEAD )
+ DEBUG [267e8d61] 	8be5b53d5c96025cdaddab54e401ed0315e38144	HEAD
+  INFO [267e8d61] Finished in 1.937 seconds with exit status 0 (successful).
+  INFO [bba1a4fc] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared /var/www/vhosts/ranking_api/releases as deploy@deploy_server
+ DEBUG [bba1a4fc] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared /var/www/vhosts/ranking_api/releases )
+  INFO [bba1a4fc] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO [f2d78f78] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared/log as deploy@deploy_server
+ DEBUG [f2d78f78] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared/log )
+  INFO [f2d78f78] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO [2da7e1c1] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared as deploy@deploy_server
+ DEBUG [2da7e1c1] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/shared )
+  INFO [2da7e1c1] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [548b62b1] Running [ -f /var/www/vhosts/ranking_api/shared/.env ] as deploy@deploy_server
+ DEBUG [548b62b1] Command: [ -f /var/www/vhosts/ranking_api/shared/.env ]
+ DEBUG [548b62b1] Finished in 0.011 seconds with exit status 0 (successful).
+ DEBUG [8a79e849] Running [ -f /var/www/vhosts/ranking_api/shared/.python-version ] as deploy@deploy_server
+ DEBUG [8a79e849] Command: [ -f /var/www/vhosts/ranking_api/shared/.python-version ]
+ DEBUG [8a79e849] Finished in 0.011 seconds with exit status 0 (successful).
+ DEBUG [e3a849fa] Running [ -f /var/www/vhosts/ranking_api/current/REVISION ] as deploy@deploy_server
+ DEBUG [e3a849fa] Command: [ -f /var/www/vhosts/ranking_api/current/REVISION ]
+ DEBUG [e3a849fa] Finished in 0.011 seconds with exit status 0 (successful).
+ DEBUG [63ff89ea] Running /usr/bin/env cat /var/www/vhosts/ranking_api/current/REVISION 2>/dev/null as deploy@deploy_server
+ DEBUG [63ff89ea] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env cat /var/www/vhosts/ranking_api/current/REVISION 2>/dev/null )
+ DEBUG [63ff89ea] 	e321150c2cf9a0db51d2c5cfc1029dd469545040
+ DEBUG [63ff89ea] Finished in 0.019 seconds with exit status 0 (successful).
+ DEBUG [76cc9b7f] Running [ -f /var/www/vhosts/ranking_api/current/REVISION_TIME ] as deploy@deploy_server
+ DEBUG [76cc9b7f] Command: [ -f /var/www/vhosts/ranking_api/current/REVISION_TIME ]
+ DEBUG [76cc9b7f] Finished in 0.011 seconds with exit status 0 (successful).
+ DEBUG [6478eba1] Running /usr/bin/env cat /var/www/vhosts/ranking_api/current/REVISION_TIME 2>/dev/null as deploy@deploy_server
+ DEBUG [6478eba1] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env cat /var/www/vhosts/ranking_api/current/REVISION_TIME 2>/dev/null )
+ DEBUG [6478eba1] 	1796546752
+ DEBUG [6478eba1] Finished in 0.014 seconds with exit status 0 (successful).
+ DEBUG [57623d7b] Running [ -f /var/www/vhosts/ranking_api/repo/HEAD ] as deploy@deploy_server
+ DEBUG [57623d7b] Command: [ -f /var/www/vhosts/ranking_api/repo/HEAD ]
+ DEBUG [57623d7b] Finished in 0.011 seconds with exit status 0 (successful).
+  INFO The repository mirror is at /var/www/vhosts/ranking_api/repo
+ DEBUG [fe75b7e1] Running if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [fe75b7e1] Command: if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi
+ DEBUG [fe75b7e1] Finished in 0.011 seconds with exit status 0 (successful).
+  INFO [d57e04b7] Running /usr/bin/env git remote set-url origin git@github.com:jedaeroweb/parcel_sorter_ranking_api.git as deploy@deploy_server
+ DEBUG [d57e04b7] Command: cd /var/www/vhosts/ranking_api/repo && ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env git remote set-url origin git@github.com:jedaeroweb/parcel_sorter_ranking_api.git )
+  INFO [d57e04b7] Finished in 0.017 seconds with exit status 0 (successful).
+  INFO [13a08705] Running /usr/bin/env git remote update --prune as deploy@deploy_server
+ DEBUG [13a08705] Command: cd /var/www/vhosts/ranking_api/repo && ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env git remote update --prune )
+ DEBUG [13a08705] 	Fetching origin
+ DEBUG [13a08705] 	From github.com:jedaeroweb/parcel_sorter_ranking_api
+   e321150..8be5b53  main       -> main
+  INFO [13a08705] Finished in 2.270 seconds with exit status 0 (successful).
+ DEBUG [84fb5e11] Running if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [84fb5e11] Command: if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi
+ DEBUG [84fb5e11] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [d02d7fbd] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/releases/20261206141424 as deploy@deploy_server
+ DEBUG [d02d7fbd] Command: cd /var/www/vhosts/ranking_api/repo && ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/releases/20261206141424 )
+  INFO [d02d7fbd] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO [71acfe50] Running /usr/bin/env git archive main | /usr/bin/env tar -x -f - -C /var/www/vhosts/ranking_api/releases/20261206141424 as deploy@deploy_server
+ DEBUG [71acfe50] Command: cd /var/www/vhosts/ranking_api/repo && ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env git archive main | /usr/bin/env tar -x -f - -C /var/www/vhosts/ranking_api/releases/20261206141424 )
+  INFO [71acfe50] Finished in 0.018 seconds with exit status 0 (successful).
+ DEBUG [fc3db6fe] Running if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [fc3db6fe] Command: if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi
+ DEBUG [fc3db6fe] Finished in 0.011 seconds with exit status 0 (successful).
+ DEBUG [403bbae9] Running /usr/bin/env git rev-list --max-count=1 main as deploy@deploy_server
+ DEBUG [403bbae9] Command: cd /var/www/vhosts/ranking_api/repo && ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env git rev-list --max-count=1 main )
+ DEBUG [403bbae9] 	8be5b53d5c96025cdaddab54e401ed0315e38144
+ DEBUG [403bbae9] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [29d0bb31] Running if test ! -d /var/www/vhosts/ranking_api/releases/20261206141424; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases/20261206141424'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [29d0bb31] Command: if test ! -d /var/www/vhosts/ranking_api/releases/20261206141424; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases/20261206141424'" 1>&2; false; fi
+ DEBUG [29d0bb31] Finished in 0.011 seconds with exit status 0 (successful).
+  INFO [f056fcb8] Running /usr/bin/env echo "8be5b53d5c96025cdaddab54e401ed0315e38144" > REVISION as deploy@deploy_server
+ DEBUG [f056fcb8] Command: cd /var/www/vhosts/ranking_api/releases/20261206141424 && ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env echo "8be5b53d5c96025cdaddab54e401ed0315e38144" > REVISION )
+  INFO [f056fcb8] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [a13b9a2d] Running if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [a13b9a2d] Command: if test ! -d /var/www/vhosts/ranking_api/repo; then echo "Directory does not exist '/var/www/vhosts/ranking_api/repo'" 1>&2; false; fi
+ DEBUG [a13b9a2d] Finished in 0.010 seconds with exit status 0 (successful).
+ DEBUG [e9fff342] Running /usr/bin/env git --no-pager log -1 --pretty=format:"%ct" main as deploy@deploy_server
+ DEBUG [e9fff342] Command: cd /var/www/vhosts/ranking_api/repo && ( export PATH="$HOME/.local/bin:$PATH" GIT_ASKPASS="/bin/echo" GIT_SSH="/tmp/git-ssh-14583301a7a46ee6d6b5.sh" ; /usr/bin/env git --no-pager log -1 --pretty=format:"%ct" main )
+ DEBUG [e9fff342] 	1796566447
+ DEBUG [e9fff342] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [43cdfebc] Running if test ! -d /var/www/vhosts/ranking_api/releases/20261206141424; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases/20261206141424'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [43cdfebc] Command: if test ! -d /var/www/vhosts/ranking_api/releases/20261206141424; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases/20261206141424'" 1>&2; false; fi
+ DEBUG [43cdfebc] Finished in 0.011 seconds with exit status 0 (successful).
+  INFO [0ae8f361] Running /usr/bin/env echo "1796566447" > REVISION_TIME as deploy@deploy_server
+ DEBUG [0ae8f361] Command: cd /var/www/vhosts/ranking_api/releases/20261206141424 && ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env echo "1796566447" > REVISION_TIME )
+  INFO [0ae8f361] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO [03e30106] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/releases/20261206141424 as deploy@deploy_server
+ DEBUG [03e30106] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/releases/20261206141424 )
+  INFO [03e30106] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [fafd43eb] Running [ -L /var/www/vhosts/ranking_api/releases/20261206141424/.env ] as deploy@deploy_server
+ DEBUG [fafd43eb] Command: [ -L /var/www/vhosts/ranking_api/releases/20261206141424/.env ]
+ DEBUG [fafd43eb] Finished in 0.011 seconds with exit status 1 (failed).
+ DEBUG [57b85d22] Running [ -f /var/www/vhosts/ranking_api/releases/20261206141424/.env ] as deploy@deploy_server
+ DEBUG [57b85d22] Command: [ -f /var/www/vhosts/ranking_api/releases/20261206141424/.env ]
+ DEBUG [57b85d22] Finished in 0.010 seconds with exit status 1 (failed).
+  INFO [fdd1183a] Running /usr/bin/env ln -s /var/www/vhosts/ranking_api/shared/.env /var/www/vhosts/ranking_api/releases/20261206141424/.env as deploy@deploy_server
+ DEBUG [fdd1183a] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env ln -s /var/www/vhosts/ranking_api/shared/.env /var/www/vhosts/ranking_api/releases/20261206141424/.env )
+  INFO [fdd1183a] Finished in 0.018 seconds with exit status 0 (successful).
+ DEBUG [19643709] Running [ -L /var/www/vhosts/ranking_api/releases/20261206141424/.python-version ] as deploy@deploy_server
+ DEBUG [19643709] Command: [ -L /var/www/vhosts/ranking_api/releases/20261206141424/.python-version ]
+ DEBUG [19643709] Finished in 0.010 seconds with exit status 1 (failed).
+ DEBUG [e58c8cdc] Running [ -f /var/www/vhosts/ranking_api/releases/20261206141424/.python-version ] as deploy@deploy_server
+ DEBUG [e58c8cdc] Command: [ -f /var/www/vhosts/ranking_api/releases/20261206141424/.python-version ]
+ DEBUG [e58c8cdc] Finished in 0.010 seconds with exit status 0 (successful).
+  INFO [f2b1d483] Running /usr/bin/env rm /var/www/vhosts/ranking_api/releases/20261206141424/.python-version as deploy@deploy_server
+ DEBUG [f2b1d483] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env rm /var/www/vhosts/ranking_api/releases/20261206141424/.python-version )
+  INFO [f2b1d483] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [a3d2ef07] Running /usr/bin/env ln -s /var/www/vhosts/ranking_api/shared/.python-version /var/www/vhosts/ranking_api/releases/20261206141424/.python-version as deploy@deploy_server
+ DEBUG [a3d2ef07] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env ln -s /var/www/vhosts/ranking_api/shared/.python-version /var/www/vhosts/ranking_api/releases/20261206141424/.python-version )
+  INFO [a3d2ef07] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [456b5674] Running /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/releases/20261206141424 as deploy@deploy_server
+ DEBUG [456b5674] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mkdir -p /var/www/vhosts/ranking_api/releases/20261206141424 )
+  INFO [456b5674] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [932f9ced] Running [ -L /var/www/vhosts/ranking_api/releases/20261206141424/log ] as deploy@deploy_server
+ DEBUG [932f9ced] Command: [ -L /var/www/vhosts/ranking_api/releases/20261206141424/log ]
+ DEBUG [932f9ced] Finished in 0.010 seconds with exit status 1 (failed).
+ DEBUG [66001280] Running [ -d /var/www/vhosts/ranking_api/releases/20261206141424/log ] as deploy@deploy_server
+ DEBUG [66001280] Command: [ -d /var/www/vhosts/ranking_api/releases/20261206141424/log ]
+ DEBUG [66001280] Finished in 0.010 seconds with exit status 0 (successful).
+  INFO [323503fd] Running /usr/bin/env rm -rf /var/www/vhosts/ranking_api/releases/20261206141424/log as deploy@deploy_server
+ DEBUG [323503fd] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env rm -rf /var/www/vhosts/ranking_api/releases/20261206141424/log )
+  INFO [323503fd] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [cede6e04] Running /usr/bin/env ln -s /var/www/vhosts/ranking_api/shared/log /var/www/vhosts/ranking_api/releases/20261206141424/log as deploy@deploy_server
+ DEBUG [cede6e04] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env ln -s /var/www/vhosts/ranking_api/shared/log /var/www/vhosts/ranking_api/releases/20261206141424/log )
+  INFO [cede6e04] Finished in 0.012 seconds with exit status 0 (successful).
+ DEBUG [e514ff0d] Running if test ! -d /var/www/vhosts/ranking_api/releases/20261206141424; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases/20261206141424'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [e514ff0d] Command: if test ! -d /var/www/vhosts/ranking_api/releases/20261206141424; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases/20261206141424'" 1>&2; false; fi
+ DEBUG [e514ff0d] Finished in 0.011 seconds with exit status 0 (successful).
+  INFO [d8147e5b] Running /usr/bin/env poetry install --no-interaction --no-root as deploy@deploy_server
+ DEBUG [d8147e5b] Command: cd /var/www/vhosts/ranking_api/releases/20261206141424 && ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env poetry install --no-interaction --no-root )
+ DEBUG [d8147e5b] 	Creating virtualenv parcel-sorter-ranking-api-Pd4LjMrD-py3.12 in /home/deploy/.cache/pypoetry/virtualenvs
+ DEBUG [d8147e5b] 	Updating dependencies
+ DEBUG [d8147e5b] 	Resolving dependencies...
+ DEBUG [d8147e5b] 	
+Package operations: 38 installs, 
+ DEBUG [d8147e5b] 	0 updates, 
+ DEBUG [d8147e5b] 	0 removals
+
+ DEBUG [d8147e5b] 	  - Installing certifi (2026.11.20)
+ DEBUG [d8147e5b] 	  - Installing charset-normalizer (3.5.3)
+ DEBUG [d8147e5b] 	  - Installing idna (3.21)
+ DEBUG [d8147e5b] 	  - Installing pycparser (3.12)
+ DEBUG [d8147e5b] 	  - Installing typing-extensions (4.16.0)
+ DEBUG [d8147e5b] 	  - Installing urllib3 (2.8.0)
+ DEBUG [d8147e5b] 	  - Installing annotated-types (0.8.0)
+ DEBUG [d8147e5b] 	  - Installing anyio (4.16.0)
+ DEBUG [d8147e5b] 	  - Installing cffi (2.1.1)
+ DEBUG [d8147e5b] 	  - Installing pyasn1 (0.6.5)
+ DEBUG [d8147e5b] 	  - Installing pydantic-core (2.50.5)
+ DEBUG [d8147e5b] 	  - Installing six (1.17.0)
+ DEBUG [d8147e5b] 	  - Installing typing-inspection (0.4.5)
+ DEBUG [d8147e5b] 	  - Installing requests (2.34.2)
+ DEBUG [d8147e5b] 	  - Installing annotated-doc (0.0.7)
+ DEBUG [d8147e5b] 	  - Installing azure-core (1.41.0)
+ DEBUG [d8147e5b] 	  - Installing click (8.5.1)
+ DEBUG [d8147e5b] 	  - Installing cryptography (44.0.3)
+ DEBUG [d8147e5b] 	  - Installing ecdsa (0.19.2)
+ DEBUG [d8147e5b] 	  - Installing h11 (0.16.0)
+ DEBUG [d8147e5b] 	  - Installing isodate (0.7.2)
+ DEBUG [d8147e5b] 	  - Installing opentelemetry-api (1.46.1)
+ DEBUG [d8147e5b] 	  - Installing packaging (26.4)
+ DEBUG [d8147e5b] 	  - Installing pydantic (2.14.4)
+ DEBUG [d8147e5b] 	  - Installing rsa (4.9.1)
+ DEBUG [d8147e5b] 	  - Installing starlette (1.10.0)
+ DEBUG [d8147e5b] 	  - Installing azure-storage-blob (12.31.1)
+ DEBUG [d8147e5b] 	  - Installing bcrypt (4.3.0)
+ DEBUG [d8147e5b] 	  - Installing fastapi (0.165.2)
+ DEBUG [d8147e5b] 	  - Installing gunicorn (23.0.0)
+ DEBUG [d8147e5b] 	  - Installing itsdangerous (2.2.0)
+ DEBUG [d8147e5b] 	  - Installing pillow (10.4.0)
+ DEBUG [d8147e5b] 	  - Installing pymysql (1.2.4)
+ DEBUG [d8147e5b] 	  - Installing python-dotenv (1.2.4)
+ DEBUG [d8147e5b] 	  - Installing python-jose (3.5.0)
+ DEBUG [d8147e5b] 	  - Installing python-multipart (0.0.20)
+ DEBUG [d8147e5b] 	  - Installing sqlalchemy (2.1.10)
+ DEBUG [d8147e5b] 	  - Installing uvicorn (0.18.3)
+ DEBUG [d8147e5b] 	
+Writing lock file
+  INFO [d8147e5b] Finished in 6.586 seconds with exit status 0 (successful).
+  INFO [6afacd20] Running /usr/bin/env ln -s /var/www/vhosts/ranking_api/releases/20261206141424 /var/www/vhosts/ranking_api/releases/current as deploy@deploy_server
+ DEBUG [6afacd20] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env ln -s /var/www/vhosts/ranking_api/releases/20261206141424 /var/www/vhosts/ranking_api/releases/current )
+  INFO [6afacd20] Finished in 0.014 seconds with exit status 0 (successful).
+  INFO [48ec1f84] Running /usr/bin/env mv /var/www/vhosts/ranking_api/releases/current /var/www/vhosts/ranking_api as deploy@deploy_server
+ DEBUG [48ec1f84] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env mv /var/www/vhosts/ranking_api/releases/current /var/www/vhosts/ranking_api )
+  INFO [48ec1f84] Finished in 0.013 seconds with exit status 0 (successful).
+ DEBUG [95cb7378] Running /usr/bin/env ls -x /var/www/vhosts/ranking_api/releases as deploy@deploy_server
+ DEBUG [95cb7378] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env ls -x /var/www/vhosts/ranking_api/releases )
+ DEBUG [95cb7378] 	20261206082943	20261206084500	20261206084626	20261206141424
+ DEBUG [95cb7378] Finished in 0.013 seconds with exit status 0 (successful).
+  INFO Keeping 3 of 4 deployed releases on deploy_server
+ DEBUG [292ea036] Running [ -d /var/www/vhosts/ranking_api/current ] as deploy@deploy_server
+ DEBUG [292ea036] Command: [ -d /var/www/vhosts/ranking_api/current ]
+ DEBUG [292ea036] Finished in 0.010 seconds with exit status 0 (successful).
+ DEBUG [0405a3b3] Running /usr/bin/env readlink /var/www/vhosts/ranking_api/current as deploy@deploy_server
+ DEBUG [0405a3b3] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env readlink /var/www/vhosts/ranking_api/current )
+ DEBUG [0405a3b3] 	/var/www/vhosts/ranking_api/releases/20261206141424
+ DEBUG [0405a3b3] Finished in 0.012 seconds with exit status 0 (successful).
+  INFO [984dc33a] Running /usr/bin/env rm -rf /var/www/vhosts/ranking_api/releases/20261206082943 as deploy@deploy_server
+ DEBUG [984dc33a] Command: ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env rm -rf /var/www/vhosts/ranking_api/releases/20261206082943 )
+  INFO [984dc33a] Finished in 0.016 seconds with exit status 0 (successful).
+ DEBUG [922a0b57] Running if test ! -d /var/www/vhosts/ranking_api/releases; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases'" 1>&2; false; fi as deploy@deploy_server
+ DEBUG [922a0b57] Command: if test ! -d /var/www/vhosts/ranking_api/releases; then echo "Directory does not exist '/var/www/vhosts/ranking_api/releases'" 1>&2; false; fi
+ DEBUG [922a0b57] Finished in 0.010 seconds with exit status 0 (successful).
+  INFO [c8e66118] Running /usr/bin/env echo "Branch main (at 8be5b53d5c96025cdaddab54e401ed0315e38144) deployed as release 20261206141424 by toughjjh" >> /var/www/vhosts/ranking_api/revisions.log as deploy@deploy_server
+ DEBUG [c8e66118] Command: cd /var/www/vhosts/ranking_api/releases && ( export PATH="$HOME/.local/bin:$PATH" ; /usr/bin/env echo "Branch main (at 8be5b53d5c96025cdaddab54e401ed0315e38144) deployed as release 20261206141424 by toughjjh" >> /var/www/vhosts/ranking_api/revisions.log )
+  INFO [c8e66118] Finished in 0.015 seconds with exit status 0 (successful).
